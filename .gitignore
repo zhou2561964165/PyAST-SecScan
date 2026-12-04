@@ -7,7 +7,6 @@ data/*
 reports/
 
 # Local documentation and generated artifacts
-README.md
 docs/
 *.doc
 *.docx
