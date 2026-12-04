@@ -1,0 +1,28 @@
+.venv/
+.runtime/
+__pycache__/
+.pytest_cache/
+data/*
+!data/pyast_secscan.demo.db
+reports/
+
+# Local documentation and generated artifacts
+README.md
+docs/
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
+*.zip
+*.log
+
+# Local environments and tooling
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.ruff_cache/
+*.pyc
+*.pyo
